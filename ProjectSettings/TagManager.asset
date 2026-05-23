@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Hand
+  - Interactable
+  - triangle
+  - BigTriangle
+  - SmallTriangle
+  - TopTriangle
+  - Square
+  - LeftFin
+  - ScoreUI
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - HandLayer
+  - Water
+  - UI
+  - Rocket
+  - ProgressBars
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Canvas
+    uniqueID: 47888569
+    locked: 0
+  - name: Rocket
+    uniqueID: 885455149
+    locked: 0
+  - name: ProgressBar
+    uniqueID: 2314337819
+    locked: 0
+  - name: Hand
+    uniqueID: 736843583
+    locked: 0
